@@ -55,7 +55,18 @@ Tap 📖 in the game to see the powers any time.
 - After changing `words5.txt`, run `node tools/build-words.js enable1.txt` to remake `words.js`
   (`enable1.txt` is the free ENABLE word list).
 
+## Words people play
+
+The game remembers every word that gets played (just the word and how many times, no names).
+To see them, run `node tools/played-words.js`. The first list shows **5-letter words that were played but don't
+have a power yet**: those are the gaps to fill in `words5.txt`.
+
 ## For grown-ups
 
 Plain HTML + JavaScript, no build step. `rules.js` is the game logic, `ui.js` is the screen, `words.js` is the
 word list. Tests: `npm test` (Node 20). Design notes: `DESIGN.md`.
+
+`wordlog.js` saves played words to the shared `kvgames` Firebase database at `crosswordcraze/words/<WORD>` (a count).
+The rule for it is the `crosswordcraze` entry in `../database.rules.json` (only allows adding 1 to an A–Z word of
+2 to 5 letters). **The rules need deploying once** before words get saved; until then, words wait in each
+player's browser and are sent later.

@@ -90,6 +90,8 @@ Removed letters never take away points already scored.
 - `words.js`: generated from the ENABLE list + `words5.txt` by `tools/build-words.js`. Re-run after editing tags.
 - `words5.txt`, `abilities.txt`: the kid's lists (source of truth).
 - `README.md`: kid-friendly rules, kept up to date.
+- `wordlog.js`: counts every main word played in Firebase `crosswordcraze/words/<WORD>` (no names); words wait in
+  localStorage if saving fails. `tools/played-words.js` lists played 5-letter words with no power (the gaps).
 
 ## Left to the builder
 

@@ -220,6 +220,7 @@
     const chk = R.checkPlacement(G, tiles);
     if (!chk.ok) { say(chk.error, true); return; }
     const res = R.playWord(G, tiles);
+    if (globalThis.CCLog) CCLog.logWord(res.main.word);
     placed = []; sel = null; cursor = null;
     say(res.main.word + '! +' + res.points + (res.points === 1 ? ' point' : ' points'));
     render();
