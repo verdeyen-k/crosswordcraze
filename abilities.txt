@@ -1,0 +1,175 @@
+CROSSWORD CRAZE - ABILITIES
+===========================
+Only 5-letter words have abilities. Shorter words just score points
+(1 point per letter placed).
+
+Each ability has a short tag in [brackets]. In words5.txt, every word
+that has that ability has the same tag next to it. words5.txt has the
+full list of words for each ability.
+
+[beam]  BEAM
+  Some of the words: LASER, LIGHT, BEAMS, SHINE, SHOOT
+  The word stays on the board. Beams shoot out in a big cross:
+  - out of BOTH ENDS of the word, all the way to the edges of the board
+  - out of the 3RD LETTER, both ways across the word, to the edges
+  Every letter the beams hit is removed. Players keep points they
+  already scored.
+
+[cross]  CROSS
+  Some of the words: CROSS, TWIST, WEAVE, KNOTS, TWINE, JOINS, JOINT,
+  LINKS, MERGE, UNITE, BLEND, CHAIN, HINGE
+  On the next player's turn, they must play a word that goes through
+  one of the letters of this word. If they can't, they miss their turn.
+
+[snake]  SNAKE LINE
+  Some of the words: SNAKE, STICK, POLES, ROPES, CABLE, STRAW, WANDS,
+  TWIGS, CORDS, VINES, LINES, STAFF, CANES
+  The player gets a thick blue line 7 squares long. They put it
+  anywhere they like, across or down. Nobody can place letters on
+  the blue squares.
+  (Claude's guesses, not decided yet: the line can only go on empty
+  squares; it stays for the rest of the game; beams pass through it
+  without breaking it.)
+
+[flood]  FLOOD
+  Some of the words: FLOOD, WATER, WAVES, RIVER, OCEAN, TIDES, TIDAL,
+  SURGE, FLOWS, RAINS, CREEK, BROOK, FLUSH, RINSE, SPRAY, SOAKS
+  The player chooses 7 letters on the board. They wash off the board
+  and go into that player's hand.
+  (Claude's guesses, not decided yet: the 7 letters can be anywhere on
+  the board; if fewer than 7 are on the board, you take them all; nobody
+  loses points; blue snake lines can't be washed away.)
+
+[burn]  BURN
+  Some of the words: BURNS, FIRES, FLAME, BLAZE, EMBER, TORCH, ASHES,
+  SMOKE, SINGE, CHARS, ROAST, GRILL, HEATS, SEARS, FIERY, FLARE
+  The opponent loses 5 letters from their hand.
+  (Claude's guesses, not decided yet: it's the NEXT player; the 5
+  letters are picked at random; burned letters are gone for good, not
+  put back in the bag; if they have fewer than 5, they lose them all.)
+
+[number]  NUMBER
+  The player draws extra letters from the bag. How many depends on the word:
+    FIRST 1    TWICE 2    THREE 3    FORTY 4    FIFTY 5    FIFTH 5
+    SIXTY 6    SIXTH 6    SEVEN 7    EIGHT 8    NINTH 9    TENTH 10
+    DOZEN 12   TWAIN 2    THIRD 3    TRIOS 3    QUADS 4
+    FOURS 4    QUINT 5    SIXES 6    OCTET 8
+  (Claude's guesses, not decided yet: FORTY/FIFTY/SIXTY count as 4/5/6
+  so they aren't too strong; if the bag has fewer letters left, you get
+  what's left.)
+
+[farm]  FARM (GROW)
+  Some of the words: HORSE, SHEEP, GOATS, CHICK, LAMBS, BULLS, GEESE,
+  DUCKS, FARMS, BARNS, FIELD, PLOWS, CROPS, WHEAT, GRAIN, SEEDS,
+  FENCE, RANCH
+  Letters grow in the empty squares next to the word, and the player
+  gets points for them. Grown letters don't have to make real words.
+  (Claude's guesses, not decided yet: 5 letters grow, taken from the bag,
+  in random empty squares touching the word; +1 point each like normal
+  letters.)
+
+[ancient]  ANCIENT (UNBREAKABLE)
+  Some of the words: OLDEN, ELDER, RELIC, RUINS, MUMMY, TOMBS, CRYPT,
+  RUNES, TOTEM, IDOLS, MYTHS, SAGES, EPOCH, AEONS
+  This word is unbreakable. Nothing can remove its letters: not beams,
+  not floods, nothing. Ancient letters also STOP beams like a wall:
+  letters behind them are safe.
+  (Claude's guesses, not decided yet: it lasts the whole game; the
+  letters look like old stone so everyone can tell.)
+
+[swamp]  SWAMP (STUCK IN THE MUD)
+  Some of the words: SWAMP, MARSH, BOGGY, MUDDY, MURKY, SLIME, SLIMY,
+  OOZES, MOSSY, FROGS, TOADS, REEDS, FENNY, MIRES, GATOR
+  The next player is stuck in the mud. On their next turn they can only
+  play words of 3 letters or fewer (so no 5-letter powers).
+  (Claude's guess, not decided yet: it lasts just that one turn.)
+
+[build]  BUILD AGAIN
+  Some of the words: BUILD, HOUSE, TOWER, BRICK, WALLS, CRANE, BOARD,
+  PLANK, NAILS, DRILL, FORTS, CABIN, LODGE, STACK, FRAME, ROOFS
+  The player gets to play another word straight away, on the same turn.
+  (Claude's guesses, not decided yet: the extra word can be a power word
+  and its power works; but a second BUILD word doesn't give a third word,
+  so it can't go on forever.)
+
+[night]  NIGHT (LIGHTS OUT)
+  Some of the words: NIGHT, DUSKY, SHADE, SHADY, GLOOM, LUNAR, MOONS,
+  SLEEP, DREAM, BLACK, DARKS, OWLET
+  On the next player's turn the board goes dark. They can only see the
+  letters near their mouse or finger, like shining a torch.
+  (Claude's guesses, not decided yet: the torch shows 2 squares all
+  around; it lasts that one turn; their own hand stays visible.)
+
+[space]  SPACE (TELEPORT)
+  Some of the words: SPACE, ORBIT, COMET, ALIEN, SOLAR, EARTH, NOVAS,
+  NOVAE, PROBE, SPACY, STARS
+  The player makes 3 teleports: each time, pick two letters anywhere on
+  the board and they swap places.
+  (Claude's guesses, not decided yet: swapped letters don't have to make
+  real words; ancient letters can't be teleported.)
+
+[christmas]  CHRISTMAS (GIVING SEASON)
+  Some of the words: ELVES, GIFTS, MERRY, CAROL, HOLLY, BELLS,
+  JOLLY, NOELS, ANGEL, MYRRH, CANDY, FEAST, SLEDS, SNOWY
+  Everyone draws 3 letters from the bag, but the player who played the
+  word draws 6.
+  (Claude's guess, not decided yet: if the bag runs low, the player who
+  played the word draws first.)
+
+[monster]  MONSTER (CHOMP)
+  Some of the words: GHOST, BEAST, DEMON, GHOUL, OGRES, TROLL, GIANT,
+  ZOMBI, WITCH, FIEND, HYDRA, GOLEM, YETIS, BOGEY, SPOOK, SCARY,
+  CREEP, SIREN
+  The player picks any word on the board and a monster eats the whole
+  word: all its letters are removed.
+  (Claude's guesses, not decided yet: ancient words can't be eaten;
+  letters that are also part of a crossing word get eaten too; nobody
+  loses points.)
+
+[paint]  PAINT (PAINT OVER)
+  Some of the words: PAINT, COLOR, BRUSH, INKED, DYERS, TINTS, MURAL,
+  EASEL, DRAWS, STAIN, GLAZE, GREEN, BROWN, WHITE, CORAL, OCHRE,
+  MAUVE, LILAC, PINKS
+  The player wipes away one blue SNAKE line, or turns one ANCIENT word
+  back into a normal word.
+  (Claude's guesses, not decided yet: you pick just one of the two; if
+  there's no snake line or ancient word on the board, nothing happens.)
+
+[robot]  ROBOT (SHIELD)
+  Some of the words: ROBOT, GEARS, BOLTS, WIRES, METAL, STEEL, CHIPS,
+  POWER, MOTOR, RIVET, SERVO, VOLTS, CLONE, BEEPS, TECHY
+  A robot guard protects the player for 2 turns.
+  (Claude's guesses, not decided yet: it blocks every power aimed at
+  you: BURN, CROSS, SWAMP and NIGHT; it doesn't protect your words on
+  the board; "2 turns" means until the end of your 2nd turn from now.)
+
+[science]  SCIENCE (EXPERIMENT)
+  Some of the words: ATOMS, TESTS, FLASK, CELLS, GENES, OXIDE, ACIDS,
+  BASES, TUBES, SCOPE, OPTIC, LOGIC, STUDY, IDEAS, NERDS, QUARK,
+  SOLID, FLUID, BRAIN, PHASE, ALLOY, ORGAN, TOXIC
+  A random power from the whole list happens, as if the player had
+  played a word from that group.
+  (Claude's guesses, not decided yet: it can't pick SCIENCE itself; the
+  game spins a wheel or flashes the picked power so everyone sees it;
+  for NUMBER it picks a random number word.)
+
+[government]  GOVERNMENT (TAXES)
+  Some of the words: VOTES, VOTER, RULES, JUDGE, COURT, MAYOR, PARTY,
+  TAXES, BILLS, STATE, CROWN, KINGS, QUEEN, ELECT, CHIEF, BOSSY,
+  GUARD, ORDER, CLERK, POLLS, CIVIC, LEGAL, REIGN, RULER, TOWNS
+  Every other player pays the player 2 of their points.
+  (Claude's guesses, not decided yet: a player with 0 or 1 points pays
+  what they have, scores never go below 0; ROBOT shield blocks taxes.)
+
+[path]  PATH (SHORTCUT)
+  Some of the words: PATHS, TRAIL, ROADS, ROUTE, TRACK, LANES, STEPS,
+  WALKS, HIKES, ALLEY, MAZES, GUIDE, TREKS, ROAMS, DRIVE, TRIPS, PAVED
+  The player's next word doesn't have to touch any other word. It can
+  go anywhere on the board.
+  (Claude's guesses, not decided yet: "next word" means the first word
+  on the player's next turn; it still can't go on blue snake squares.)
+
+[love]  LOVE (HEART)
+  Some of the words: LOVES, LOVED, LOVER, HEART, KISSY, ADORE, CUPID,
+  DEARS, HONEY, SWEET, CARES, CHARM, ROSES, CRUSH, AMOUR, BUDDY, BRIDE
+  The player gets +5 bonus points.

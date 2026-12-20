@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crossword Craze</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- setup -->
+<section id="setup" class="screen">
+  <h1 class="logo">Crossword <span>Craze</span></h1>
+  <p class="sub">Make words. Five-letter words have <b>powers</b>!</p>
+  <div class="card">
+    <h2>How many players?</h2>
+    <div class="row seg" id="count">
+      <button data-n="2" aria-pressed="true">2</button><button data-n="3">3</button><button data-n="4">4</button>
+    </div>
+    <h2>Colours <span class="muted">(tap to change)</span></h2>
+    <div class="row" id="colors"></div>
+    <button class="big" id="start">Start!</button>
+  </div>
+  <button class="link" data-open-powers>📖 See all 20 powers</button>
+</section>
+
+<!-- pass the device -->
+<section id="cover" class="screen" hidden>
+  <div class="cover-box">
+    <div class="cover-name" id="cover-name"></div>
+    <div id="cover-news" class="news"></div>
+    <button class="big" id="cover-go">Tap to start your turn</button>
+    <p class="muted">Others: don't peek at the letters!</p>
+  </div>
+</section>
+
+<!-- game -->
+<section id="game" class="screen" hidden>
+  <div class="bar">
+    <div id="scores" class="scores"></div>
+    <div class="bag" title="Letters left in the bag">🎒 <span id="bagn"></span></div>
+    <button class="icon-btn" data-open-powers title="Powers">📖</button>
+  </div>
+  <div id="msg" class="msg"></div>
+  <div class="board-wrap"><div id="board" class="board"></div></div>
+  <div id="mode" class="mode" hidden>
+    <span id="mode-text"></span>
+    <button id="mode-rotate" hidden>↻ Turn</button>
+    <button id="mode-done" hidden>Done</button>
+    <button id="mode-skip">Skip</button>
+  </div>
+  <div id="hand" class="hand"></div>
+  <div class="row controls">
+    <button class="big" id="play">Play word</button>
+    <button id="clear">Clear</button>
+    <button id="shuffle">Shuffle</button>
+    <button id="pass">Pass</button>
+  </div>
+</section>
+
+<!-- end -->
+<section id="end" class="screen" hidden>
+  <h1 class="logo">Game over!</h1>
+  <div class="card" id="final"></div>
+  <button class="big" id="again">Play again</button>
+</section>
+
+<div id="banner" class="banner" hidden><div class="banner-box"><div id="banner-emoji" class="banner-emoji"></div><div id="banner-name" class="banner-name"></div><div id="banner-text"></div></div></div>
+
+<div id="powers" class="overlay" hidden>
+  <div class="overlay-box">
+    <div class="row"><h2>The 20 powers</h2><span class="spacer"></span><button id="powers-close">Close</button></div>
+    <p class="muted">Play a 5-letter word from a group to use its power. Shorter words just score points.</p>
+    <div id="powers-list"></div>
+  </div>
+</div>
+
+<script src="words.js"></script>
+<script src="rules.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>
